@@ -1,0 +1,39 @@
+- task: 英语或德语口语30min
+  target: 100
+  progress: 10
+  dropbox: "https://www.dropbox.com/scl/fo/pqj488x4qf1y525zjm72y/AJT_51eoehgfQSpnhay5S00?rlkey=ijco68zaj6dlzeuptkfzzd6ca&st=mxw9udvw&dl=0"
+- task: 德语50x5刷app+5x1小节书
+  target: 0
+  progress: 0
+  dropbox: "https://www.dropbox.com/scl/fo/pqj488x4qf1y525zjm72y/AJT_51eoehgfQSpnhay5S00?rlkey=ijco68zaj6dlzeuptkfzzd6ca&st=mxw9udvw&dl=0"
+- task: 英语单词500x5+5x30min/day听说
+  target: 0
+  progress: 0
+  dropbox: "https://www.dropbox.com/scl/fo/pqj488x4qf1y525zjm72y/AJT_51eoehgfQSpnhay5S00?rlkey=ijco68zaj6dlzeuptkfzzd6ca&st=mxw9udvw&dl=0"
+- task: 处理代码
+  target: 0
+  progress: 0
+  dropbox: "https://www.dropbox.com/scl/fo/pqj488x4qf1y525zjm72y/AJT_51eoehgfQSpnhay5S00?rlkey=ijco68zaj6dlzeuptkfzzd6ca&st=mxw9udvw&dl=0"
+- task: 阅读
+  target: 0
+  progress: 0
+  dropbox: "https://www.dropbox.com/scl/fo/pqj488x4qf1y525zjm72y/AJT_51eoehgfQSpnhay5S00?rlkey=ijco68zaj6dlzeuptkfzzd6ca&st=mxw9udvw&dl=0"
+- task: 文献
+  target: 0
+  progress: 0
+  dropbox: "https://www.dropbox.com/scl/fo/pqj488x4qf1y525zjm72y/AJT_51eoehgfQSpnhay5S00?rlkey=ijco68zaj6dlzeuptkfzzd6ca&st=mxw9udvw&dl=0"
+- task: phase field modelling
+  target: 0
+  progress: 0
+  dropbox: "https://www.dropbox.com/scl/fo/pqj488x4qf1y525zjm72y/AJT_51eoehgfQSpnhay5S00?rlkey=ijco68zaj6dlzeuptkfzzd6ca&st=mxw9udvw&dl=0"
+- task: 机动（运动类）
+  target: 0
+  progress: 0
+  dropbox: "https://www.dropbox.com/scl/fo/pqj488x4qf1y525zjm72y/AJT_51eoehgfQSpnhay5S00?rlkey=ijco68zaj6dlzeuptkfzzd6ca&st=mxw9udvw&dl=0"
+- task: 机动（学习类）
+  target: 0
+  progress: 0
+  dropbox: "https://www.dropbox.com/scl/fo/pqj488x4qf1y525zjm72y/AJT_51eoehgfQSpnhay5S00?rlkey=ijco68zaj6dlzeuptkfzzd6ca&st=mxw9udvw&dl=0"
+
+
+
